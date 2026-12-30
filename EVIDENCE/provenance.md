@@ -1,0 +1,5 @@
+# Evidence provenance
+
+The local Expando Evidence case retained 141 artifacts at the verified repair checkpoint. Its full verification checked 141 files and returned 141 passes, zero hash failures, zero journal-chain failures. The public package is a separate, deliberately scoped subset. It includes original narrow artifacts and line-selected/renamed derivatives; see Logs-and-Evidence/source-provenance.tsv for source file identities and SHA-256. SHA256SUMS.tsv hashes the distribution files, not an assertion that derivatives are byte-identical to originals. Raw ETLs are intentionally excluded from the shared archive because system-wide events may expose unrelated processes; their hashes are retained locally and disclosed as provenance. Original binaries, registry exports and diagnostic payloads are not redistributed.
+
+No raw personal or account data is required to reproduce the method. Validate any supplied package independently with Get-FileHash -Algorithm SHA256; compare with SHA256SUMS.tsv. The source and output hash are identical only for byte-preserved copies; transformed excerpts have their own hash.

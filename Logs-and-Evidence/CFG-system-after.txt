@@ -1,0 +1,10 @@
+
+
+OverrideCFG            : False
+OverrideStrictCFG      : False
+Enable                 : OFF
+SuppressExports        : OFF
+StrictControlFlowGuard : OFF
+
+
+

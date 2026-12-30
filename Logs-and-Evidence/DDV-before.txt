@@ -1,0 +1,18 @@
+2026-12-30T03:59:58.3855493-08:00
+== Token elevated? ==
+False
+== Diagnostic Data Viewer read-only API ==
+Service "Connected User Experiences and Telemetry" is not running
+Diagnostic Data Viewing is enabled for this device.
+== DiagTrack again ==
+
+SERVICE_NAME: DiagTrack 
+        TYPE               : 10  WIN32_OWN_PROCESS  
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0  (0x0)
+        SERVICE_EXIT_CODE  : 0  (0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0xbb8
+        PID                : 7012
+        FLAGS              : 

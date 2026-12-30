@@ -1,0 +1,8 @@
+      ServiceStatusInfo,     787771,          DiagTrack,             none,         stopped,   auto,    0, unknown
+      ServiceStatusInfo,     975066,          DiagTrack,             none,    startPending,   auto,    0, unknown
+      ServiceStatusInfo,     988911,          DiagTrack,             none,    startPending,   auto, 63356, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+Microsoft.Windows.SvchostTelemetryProvider/LoadingServiceDll/,     989208,        "Unknown" (63356),      48104,   3, , , , , "DllName : \"c:\windows\system32\diagtrack.dll\""
+Microsoft-Windows-Services-Svchost/ServiceMain/win:Start,     993051,        "Unknown" (63356),      48104,  12, , , , , "ServiceName : \"DiagTrack\""
+      ServiceStatusInfo,     993101,          DiagTrack,             none,    startPending,   auto, 63356, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+Microsoft-Windows-Services-Svchost/ServiceMain/win:Stop,     993227,        "Unknown" (63356),      48104,  11, , , , , "ServiceName : \"DiagTrack\""
+Microsoft.Windows.SvchostTelemetryProvider/UnloadingServiceDll/,     993228,        "Unknown" (63356),      48104,  11, , , , , "DllName : \"c:\windows\system32\diagtrack.dll\""

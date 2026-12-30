@@ -1,0 +1,102 @@
+
+C:\Windows\System32\diagtrack.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180001000 <.text>:
+1801ccb40: 48 83 ec 28                 	subq	$0x28, %rsp
+1801ccb44: 83 64 24 30 00              	andl	$0x0, 0x30(%rsp)
+1801ccb49: 48 ff 15 00 9d 1d 00        	callq	*0x1d9d00(%rip)         # 0x1803a6850
+1801ccb50: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccb55: 41 b9 04 00 00 00           	movl	$0x4, %r9d
+1801ccb5b: 4c 8d 44 24 30              	leaq	0x30(%rsp), %r8
+1801ccb60: 48 8b c8                    	movq	%rax, %rcx
+1801ccb63: 41 8d 51 fe                 	leal	-0x2(%r9), %edx
+1801ccb67: 48 ff 15 fa 9c 1d 00        	callq	*0x1d9cfa(%rip)         # 0x1803a6868
+1801ccb6e: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccb73: 85 c0                       	testl	%eax, %eax
+1801ccb75: 75 18                       	jne	0x1801ccb8f <.text+0x1cbb8f>
+1801ccb77: ba de 0a 00 00              	movl	$0xade, %edx            # imm = 0xADE
+1801ccb7c: 48 8b 4c 24 28              	movq	0x28(%rsp), %rcx
+1801ccb81: 4c 8d 05 80 42 1e 00        	leaq	0x1e4280(%rip), %r8     # 0x1803b0e08
+1801ccb88: e8 77 ab fa ff              	callq	0x180177704 <.text+0x176704>
+1801ccb8d: eb 42                       	jmp	0x1801ccbd1 <.text+0x1cbbd1>
+1801ccb8f: 8b 44 24 30                 	movl	0x30(%rsp), %eax
+1801ccb93: a8 01                       	testb	$0x1, %al
+1801ccb95: 74 08                       	je	0x1801ccb9f <.text+0x1cbb9f>
+1801ccb97: a8 02                       	testb	$0x2, %al
+1801ccb99: 75 04                       	jne	0x1801ccb9f <.text+0x1cbb9f>
+1801ccb9b: a8 04                       	testb	$0x4, %al
+1801ccb9d: 74 30                       	je	0x1801ccbcf <.text+0x1cbbcf>
+1801ccb9f: 41 b8 04 00 00 00           	movl	$0x4, %r8d
+1801ccba5: 48 8d 54 24 30              	leaq	0x30(%rsp), %rdx
+1801ccbaa: 83 e0 f9                    	andl	$-0x7, %eax
+1801ccbad: 83 c8 01                    	orl	$0x1, %eax
+1801ccbb0: 89 44 24 30                 	movl	%eax, 0x30(%rsp)
+1801ccbb4: 41 8d 48 fe                 	leal	-0x2(%r8), %ecx
+1801ccbb8: 48 ff 15 a1 9c 1d 00        	callq	*0x1d9ca1(%rip)         # 0x1803a6860
+1801ccbbf: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccbc4: 85 c0                       	testl	%eax, %eax
+1801ccbc6: 75 07                       	jne	0x1801ccbcf <.text+0x1cbbcf>
+1801ccbc8: ba e5 0a 00 00              	movl	$0xae5, %edx            # imm = 0xAE5
+1801ccbcd: eb ad                       	jmp	0x1801ccb7c <.text+0x1cbb7c>
+1801ccbcf: 33 c0                       	xorl	%eax, %eax
+1801ccbd1: 48 83 c4 28                 	addq	$0x28, %rsp
+1801ccbd5: c3                          	retq
+1801ccbd6: cc                          	int3
+1801ccbd7: cc                          	int3
+1801ccbd8: cc                          	int3
+1801ccbd9: cc                          	int3
+1801ccbda: cc                          	int3
+1801ccbdb: cc                          	int3
+1801ccbdc: cc                          	int3
+1801ccbdd: cc                          	int3
+1801ccbde: cc                          	int3
+1801ccbdf: cc                          	int3
+1801ccbe0: 48 83 ec 28                 	subq	$0x28, %rsp
+1801ccbe4: 83 64 24 30 00              	andl	$0x0, 0x30(%rsp)
+1801ccbe9: 48 ff 15 60 9c 1d 00        	callq	*0x1d9c60(%rip)         # 0x1803a6850
+1801ccbf0: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccbf5: 41 b9 04 00 00 00           	movl	$0x4, %r9d
+1801ccbfb: 4c 8d 44 24 30              	leaq	0x30(%rsp), %r8
+1801ccc00: 48 8b c8                    	movq	%rax, %rcx
+1801ccc03: 41 8d 51 03                 	leal	0x3(%r9), %edx
+1801ccc07: 48 ff 15 5a 9c 1d 00        	callq	*0x1d9c5a(%rip)         # 0x1803a6868
+1801ccc0e: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccc13: 85 c0                       	testl	%eax, %eax
+1801ccc15: 75 18                       	jne	0x1801ccc2f <.text+0x1cbc2f>
+1801ccc17: ba f1 0a 00 00              	movl	$0xaf1, %edx            # imm = 0xAF1
+1801ccc1c: 48 8b 4c 24 28              	movq	0x28(%rsp), %rcx
+1801ccc21: 4c 8d 05 e0 41 1e 00        	leaq	0x1e41e0(%rip), %r8     # 0x1803b0e08
+1801ccc28: e8 d7 aa fa ff              	callq	0x180177704 <.text+0x176704>
+1801ccc2d: eb 3f                       	jmp	0x1801ccc6e <.text+0x1cbc6e>
+1801ccc2f: 8b 44 24 30                 	movl	0x30(%rsp), %eax
+1801ccc33: a8 01                       	testb	$0x1, %al
+1801ccc35: 74 08                       	je	0x1801ccc3f <.text+0x1cbc3f>
+1801ccc37: a8 02                       	testb	$0x2, %al
+1801ccc39: 74 04                       	je	0x1801ccc3f <.text+0x1cbc3f>
+1801ccc3b: a8 04                       	testb	$0x4, %al
+1801ccc3d: 75 2d                       	jne	0x1801ccc6c <.text+0x1cbc6c>
+1801ccc3f: 41 b8 04 00 00 00           	movl	$0x4, %r8d
+1801ccc45: 48 8d 54 24 30              	leaq	0x30(%rsp), %rdx
+1801ccc4a: 83 c8 07                    	orl	$0x7, %eax
+1801ccc4d: 89 44 24 30                 	movl	%eax, 0x30(%rsp)
+1801ccc51: 41 8d 48 03                 	leal	0x3(%r8), %ecx
+1801ccc55: 48 ff 15 04 9c 1d 00        	callq	*0x1d9c04(%rip)         # 0x1803a6860
+1801ccc5c: 0f 1f 44 00 00              	nopl	(%rax,%rax)
+1801ccc61: 85 c0                       	testl	%eax, %eax
+1801ccc63: 75 07                       	jne	0x1801ccc6c <.text+0x1cbc6c>
+1801ccc65: ba f8 0a 00 00              	movl	$0xaf8, %edx            # imm = 0xAF8
+1801ccc6a: eb b0                       	jmp	0x1801ccc1c <.text+0x1cbc1c>
+1801ccc6c: 33 c0                       	xorl	%eax, %eax
+1801ccc6e: 48 83 c4 28                 	addq	$0x28, %rsp
+1801ccc72: c3                          	retq
+1801ccc73: cc                          	int3
+1801ccc74: cc                          	int3
+1801ccc75: cc                          	int3
+1801ccc76: cc                          	int3
+1801ccc77: cc                          	int3
+1801ccc78: cc                          	int3
+1801ccc79: cc                          	int3
+1801ccc7a: cc                          	int3
+1801ccc7b: cc                          	int3

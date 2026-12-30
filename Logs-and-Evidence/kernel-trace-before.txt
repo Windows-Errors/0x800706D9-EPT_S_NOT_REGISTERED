@@ -1,0 +1,7 @@
+OS Build Number      : 26340
+Clock type           : PerfCounter
+Start time (UTC)     : 2026/12/30:12:27:20.2126102
+End time (UTC)       : 2026/12/30:12:27:24.9571282  (+         0:00:00:04.7445180)
+Total # Lost Buffers : 0
+Total # Lost Events  : 0
+Number of Traces     : 1

@@ -1,0 +1,10 @@
+  TimeDateStamp: 2036-01-07 17:00:34 (0x7C2D3732)
+  PointerToSymbolTable: 0x0
+  CheckSum: 0xC7C5D5
+  Subsystem: IMAGE_SUBSYSTEM_NATIVE (0x1)
+  Checksum: 0
+  InitialIP: 0
+  Name: NtQueryInformationProcess
+  RVA: 0x9B15B0
+  Name: NtSetInformationProcess
+  RVA: 0xADF430

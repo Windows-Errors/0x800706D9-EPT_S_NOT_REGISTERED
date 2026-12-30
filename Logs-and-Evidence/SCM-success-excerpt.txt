@@ -1,0 +1,18 @@
+      ServiceStatusInfo,     513301,          DiagTrack,             none,         stopped,   auto,    0, unknown
+      ServiceStatusInfo,     716431,          DiagTrack,             none,    startPending,   auto,    0, unknown
+      ServiceStatusInfo,     729725,          DiagTrack,             none,    startPending,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+Microsoft.Windows.SvchostTelemetryProvider/LoadingServiceDll/,     729932,        "Unknown" (59424),      51804,   0, , , , , "DllName : \"c:\windows\system32\diagtrack.dll\""
+Microsoft-Windows-Services-Svchost/ServiceMain/win:Start,     731938,        "Unknown" (59424),      51804,  11, , , , , "ServiceName : \"DiagTrack\""
+      ServiceStatusInfo,     731968,          DiagTrack,             none,    startPending,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,     874977,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+Microsoft-Windows-Services-Svchost/ServiceMain/win:Stop,     875057,        "Unknown" (59424),      51804,  21, , , , , "ServiceName : \"DiagTrack\""
+      ServiceStatusInfo,     933459,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    1281406,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    1652040,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    1983235,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    2331506,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    2706318,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    3049492,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    3390970,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    3714321,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p
+      ServiceStatusInfo,    4059879,          DiagTrack,             none,         running,   auto, 59424, C:\WINDOWS\System32\svchost.exe -k utcsvc -p

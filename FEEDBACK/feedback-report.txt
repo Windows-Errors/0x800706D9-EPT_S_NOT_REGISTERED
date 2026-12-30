@@ -1,0 +1,15 @@
+TITLE: Feedback Hub and diagnostic data collection fail with 0x800706D9 when DiagTrack startup exits after strict CFG mitigation request is denied
+
+CATEGORY: Feedback Hub / diagnostics and feedback (choose most applicable category available)
+
+ENVIRONMENT: Windows Insider build 26340; Feedback Hub 2.2611.203.0. Optional diagnostic data and data viewing enabled. System CFG OFF by configuration.
+
+EXPECTED: DiagTrack should start and register required diagnostics endpoints, or surface a clear actionable error when its mandatory initialization policy cannot be applied. Feedback Hub should not silently lose advanced diagnostic collection.
+
+ACTUAL: DiagTrack remained START_PENDING with checkpoint 1, despite the ServiceMain callback returning and DLL unloading. Feedback Hub native diagnostic operations repeatedly returned HRESULT 0x800706D9 (EPT_S_NOT_REGISTERED). Diagnostic Data Viewer warned that the telemetry service was not running.
+
+EVIDENCE: A controlled SCM + kernel ETW capture (zero events/buffers lost) showed ServiceMain returning 176 microseconds after entry, DLL unload immediately afterward, and the third NtSetInformationProcess call returning STATUS_ACCESS_DENIED (0xC0000022). Static control flow and disposable-process A/B tests identify the relevant CFG enablement path. With CFG and SuppressExports enabled for the exact svchost.exe executable via documented Set-ProcessMitigation, the same controlled startup reached RUNNING in 143.039 ms; corresponding initial mitigation calls returned success, and all 64 set-information calls in the observed initialization interval succeeded. Global mitigations remained unchanged. Get-DiagnosticDataViewingSetting no longer reported an unavailable telemetry service, and Feedback Hub resumed downloading performance data. No reboot was performed.
+
+REQUEST: Please investigate why DiagTrack leaves SCM stuck START_PENDING when this early mitigation request fails, and ensure the application surfaces a meaningful diagnostic rather than a generic endpoint-mapper HRESULT. If CFG-at-creation is required, please make the prerequisite explicit and handle failure cleanly. A path-specific override was successful in this incident, but the fix affects future instances of svchost.exe and should not have to be guessed by users.
+
+ATTACHMENT: Evidence ZIP contains relevant trace excerpts, independent verification, policy before/after, hashes and the methodological report. Raw system-wide ETLs are preserved locally and available on request.
